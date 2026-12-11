@@ -122,12 +122,6 @@ Expanded the workflow with duplicate detection, conditional branching, SMTP noti
 
 Concluded the learning lab by documenting the workflow architecture and recording a complete engineering walkthrough.
 
-### 📂 Repository Contents
-
-| File | Description |
-|------|-------------|
-| `week1_reflection_video.txt` | Contains the secure Loom link to the complete technical walkthrough explaining the architecture, implementation, debugging process, and lessons learned. |
-
 ---
 
 # 🛠️ Technologies Explored
